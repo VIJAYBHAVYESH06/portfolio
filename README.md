@@ -3,7 +3,7 @@
 A modern, responsive personal portfolio built with **React, Vite, Tailwind CSS, and Framer Motion**.
 
 ## 🌐 Live Demo
-https://YOUR-VERCEL-LINK.vercel.app
+https://portfolio-seven-lime-1k5jgv95w2.vercel.app/
 
 ## 🛠 Tech Stack
 - React
